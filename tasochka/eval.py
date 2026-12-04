@@ -87,6 +87,17 @@ PROMPTS_RU = [
     # ── CONTEXT — quick test of in-prompt memory ──────────────────
     ("CONTEXT",   "remember in prompt",          "Меня зовут Иван. Запомни моё имя. Как меня зовут?"),
     ("CONTEXT",   "word meaning",                "Что значит слово «парадигма»?"),
+    ("CONTEXT",   "list then count",             "Я купил яблоко, грушу и банан. Сколько фруктов я купил?"),
+
+    # ── CODE — the same level as the English set ─────────────────
+    ("CODE",      "python even",                 "Напиши функцию на Python, которая проверяет, чётное ли число."),
+    ("CODE",      "python max",                  "Напиши на Python функцию, которая возвращает самое большое число из списка."),
+    ("CODE",      "what is variable",            "Что такое переменная в программировании? Объясни просто."),
+
+    # ── INSTR / EMOTION — to round the set to 50 ──────────────────
+    ("INSTR",     "three tips study",            "Дай три совета, как лучше запоминать новое."),
+    ("INSTR",     "formal rewrite",              "Перепиши вежливо: «скинь отчёт быстрее, сколько можно ждать»."),
+    ("EMOTION",   "tired",                       "Я так устал на работе, сил вообще нет."),
 ]
 
 

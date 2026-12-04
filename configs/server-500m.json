@@ -1,5 +1,5 @@
 {
-  "_comment": "~490M параметров, английский ~70% + русский ~30%, ~15B токенов (≈30 токенов/параметр). Одна GPU 24GB+ (5090/A100/4090). Данные: python scripts/download_mix.py на сервере. batch 4 x accum 64 x ctx 2048 = 524k токенов на шаг; на GPU 40-80GB можно batch 8-16 и accum 32-16 (произведение держать 256).",
+  "_comment": "~490M параметров, русский ~60% (основной) + английский ~40%, ~15B токенов (≈30 токенов/параметр). Одна GPU 24GB+ (5090/A100/4090), диск 250GB+. Данные: python scripts/download_mix.py на сервере. batch 4 x accum 64 x ctx 2048 = 524k токенов на шаг; на GPU 40-80GB можно batch 8-16 и accum 32-16 (произведение держать 256).",
   "data": "datasets/mix",
   "checkpoint": "checkpoints/server-500m",
   "max_dataset_chars": 68000000000,
