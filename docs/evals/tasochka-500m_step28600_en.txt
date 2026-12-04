@@ -1,0 +1,455 @@
+# Tasochka AI honest evaluation (50 en prompts, none verbatim in training seeds)
+# checkpoint: checkpoints/server-500m/exports/step_028600
+# vocab=48000 ctx=2048 layers=24 dim=1280
+# sampling: temp=0.8 top_k=50 top_p=0.92 rep_penalty=1.18 no_repeat_ngram=3 seed=42 max_new=180
+
+=========================================================
+[01/50] CHAT       | greet
+USER: Hi there!
+---------------------------------------------------------
+Hello there! How can I help you today?
+
+
+=========================================================
+[02/50] CHAT       | small-talk
+USER: It's raining all day and I'm bored.
+---------------------------------------------------------
+It's raining all day, and I'm bored.
+
+
+=========================================================
+[03/50] IDENTITY   | who are you
+USER: Who are you?
+---------------------------------------------------------
+I am Sir Edward, a private investigator with an interest in the law. I've been fortunate enough to have worked for some of the most powerful men and women in the land, providing valuable insights into various aspects of business, politics, and society.
+
+
+=========================================================
+[04/50] IDENTITY   | one sentence
+USER: Describe yourself in one sentence.
+---------------------------------------------------------
+I'm a small-town business owner, but I can't help but think about my day in the small town. The smell of fresh bread wafting from the kitchen and the sound of people walking by have been like a whispered secret for months now – it's all so... smooth.
+
+
+=========================================================
+[05/50] FACT       | capital france
+USER: What is the capital of France?
+---------------------------------------------------------
+The capital of France is Paris. It's a city that's famous for its stunning architecture, art, and history. The iconic Eiffel Tower, which stands over 200 feet tall and covers an area of 30 acres, has become a symbol of French power, creativity, and cultural heritage.
+
+
+=========================================================
+[06/50] FACT       | capital japan
+USER: What is the capital of Japan?
+---------------------------------------------------------
+The capital of Japan is Tokyo. It's located in the center of the country, with a population of around 1 billion people and an area covering about 35 square kilometers.
+
+
+=========================================================
+[07/50] FACT       | photosynthesis
+USER: What is photosynthesis?
+---------------------------------------------------------
+Photosynthesis is a biological process that occurs when plants, algae, and certain bacteria convert sunlight into chemical energy through the photosynthetic reaction. This process involves two main components:
+
+1. Photosystem I (P2O5): It generates oxygen by converting light-sensitive chlorophyll molecules from the light-absorbing pigments in water to carbon dioxide and hydrogen gas.
+2. Photosynthase: It converts solar energy to chemical energy using enzymes called diatoms, which catalyze the conversion of glucose into ATP via the Calvin cycle.
+3. Phototrophic photorespiration (PP4) reaction: During this step, the chlorophyll absorbs light and releases oxygen as a waste product, producing the energy required for photosynthesis.
+
+Photosynthetic processes can be divided into three main stages: light-dependent reactions
+
+=========================================================
+[08/50] FACT       | water boiling
+USER: At what temperature does water boil?
+---------------------------------------------------------
+At a temperature of about 393 degrees Fahrenheit (175 degrees Celsius), water boils at a pressure of around 1.1 kilo-liter per square meter, making it impossible to boil water directly in the refrigerator or freezer without significant heating.
+
+
+=========================================================
+[09/50] FACT       | shakespeare
+USER: Who wrote Romeo and Juliet?
+---------------------------------------------------------
+The question of who wrote Romeo and Juliet remains a topic of debate among literary critics. Some believe it was the playwright Antonio de Nebrija, best known for his comedy The Birthday Party (1609), which he adapted into a tragedy with its own plot and characters. Others claim that Shakespeare's play, although written by an Englishman, was actually created under the influence of another Italian writer named Dante Alighieri.
+
+It is also possible that the author of Romeo & Juliet is a different person from the one who made the original version, perhaps someone with diverse backgrounds or experiences who struggled to create their own version of this work. Furthermore, there are also those who say that the first published version of the story was written by the same author as the second, but it may have been edited by other authors in order to make it more
+
+=========================================================
+[10/50] FACT       | gravity
+USER: Explain gravity to a ten-year-old.
+---------------------------------------------------------
+Gravity is an essential concept that plays a crucial role in physics and engineering. At the heart of gravity lies the concept of angular momentum, or the amount of gravitational force acting on objects at rest.
+
+Think of gravity as the tendency to place objects at certain points along a line, where they follow a curved path without being affected by any external forces. When you're standing still, gravity becomes unreliable because it pulls all things upwards, except for those with mass, like your feet and your hands. However, when you move around, gravity remains constant, regardless of what's happening.
+
+Imagine if there were no weight attached to this object at every point, causing its surface area to expand indefinitely, even though the object itself is stationary. This would be an example of gravity - without it, matter and energy would remain in motion, unaffected by
+
+=========================================================
+[11/50] REASONING  | add
+USER: What is 23 + 47?
+---------------------------------------------------------
+23 + 47 is a number that can be expressed as the sum of two numbers, i.e., 23 = 1*7 + 2*4 + 3*5. This means that we have three pairs: (1+2)*(1+3), which equals 5; (2+4)*(-5); and (3+8)*-6.
+
+We want to find the value of 22, so we take one pair: 1*21 + 7*11 = 225. However, this would result in two numbers with no common factors other than 1 or 0. For this to occur, there must be another number in between -22 and 25 that does not contain both 1 and 21. Therefore, for any integer n greater than 23, 2^n ≡ 1 (mod 24). Since the sum is odd (even if it's even), the
+
+=========================================================
+[12/50] REASONING  | money
+USER: Tom had $100 and spent $37. How much does he have left?
+---------------------------------------------------------
+Tom has $100 and spent $37.
+He also had $33, which is a difference of 100 - 37 = 38 dollars. To find out how much he left, we need to subtract the interest that Tom added on top of his initial amount from his original total: $140 - 39 = $70.
+We are given that the remaining balance was originally at $38 + $65 = $92. So, Tom's new balance now equals $92 + $42 = $110.
+#### 110
+The answer is: 111
+
+
+=========================================================
+[13/50] REASONING  | day-of-week
+USER: If today is Wednesday, what day will it be in 5 days?
+---------------------------------------------------------
+To solve this problem, let's break it down into the steps needed to reach a certain day. First, we need to determine what day is today in 5 days: Tuesday or Wednesday? If it's Monday, then Thursday will be Sunday and so on until Wednesday or Friday (5-6 days).
+
+If tomorrow is Saturday, then Saturday will be Monday and so forth, but Wednesday will not be Sunday yet because if it's Sunday that day then Monday becomes Friday before Wednesday becomes Saturday; otherwise, the answer would have been Sunday. So, for instance, Tuesday is Saturday and Monday, which means Tuesday will be Saturday but Wednesday, which is Sunday since it has already occurred when the day was set.
+
+However, we should still consider the fact that Tuesday and Thursday are both Friday even though they do have a Saturday as well. Since Monday does not have a Sunday after that Saturday
+
+=========================================================
+[14/50] INSTR      | five fruits
+USER: List five fruits.
+---------------------------------------------------------
+Here are five fruits: bananas, grapefruit, blueberries, kiwis, strawberries, and tangerines.
+
+
+=========================================================
+[15/50] INSTR      | email
+USER: Write a short email asking my manager for a day off.
+---------------------------------------------------------
+Dear [Manager's Name],
+
+Thank you for reaching out to me with your request. I'm thrilled that you're interested in the flexibility and camaraderie of our team, as we all work under different schedules every day. My name is [Your Name], and I've been here at this company since 2018, serving as an executive leader and chief data analyst.
+
+To be honest, we have a busy schedule but also very flexible workspaces. Our team members are always on call throughout the week, sharing tasks and responsibilities across various departments. We enjoy collaborating with other teams, whether it's marketing, sales, or operations, which helps us stay connected even when they don't share any common goals.
+
+We believe that a well-structured and collaborative environment plays a significant role in our success. By having regular communication channels, you can
+
+=========================================================
+[16/50] INSTR      | summarize
+USER: Summarize in one sentence: The cat sat on the mat all afternoon, watching birds through the window and ignoring everyone.
+---------------------------------------------------------
+The cat sat on the mat all afternoon, watching birds through the window and ignoring everyone.
+
+
+=========================================================
+[17/50] CODE       | python reverse
+USER: Write a Python function that reverses a string.
+---------------------------------------------------------
+Here is a Python function that reverses a string:
+```python
+def reverse_string(s):
+    return ''.join(reversed(s))
+```
+This function uses the `re` module in Python to remove spaces and convert the input string into a list of characters. It then joins the reversed list back together with space using slicing (`s[::-1]`). The resulting reversed string is formed by concatenating the original string with its reversed version using `'.'`.
+
+You can use this function like this:
+>>> reverse_ascending('Hello World') >>> reverse_and_reverse() ('World')
+The output will be:
+
+```javascript
+String[] reversed = [''.joining(reverse_ascended) for _, reverse_reversal
+
+=========================================================
+[18/50] CREATIVE   | haiku
+USER: Write a haiku about autumn.
+---------------------------------------------------------
+In autumn, a kaleidoscope of colors and the scent of autumn's bounty envelops us. The crisp air is filled with an endless array of vibrant hues, each one its own beauty to behold.
+
+
+=========================================================
+[19/50] CREATIVE   | cafe name
+USER: Suggest a name for a cozy coffee shop.
+---------------------------------------------------------
+"Beverly's Cozy Shop" is a popular name, and it sounds like a good fit for your coffee shop. The word "cozy" conveys the feeling of being warm and cozy in your home.
+
+
+=========================================================
+[20/50] EMOTION    | nervous
+USER: I'm really nervous about my job interview tomorrow.
+---------------------------------------------------------
+It's natural to feel apprehensive about your job interview, especially after weeks of planning and preparation. I want you to remember that it's okay to take some time for yourself before the interview.
+
+Before we dive into your thoughts, could you please tell me a bit more about what specifically is driving your anxiety? Is there anything specific you're worried about in terms of the company culture or the role itself? This will help us better understand where you'd like to be during our conversation.
+
+
+=========================================================
+[21/50] EDGE       | unknown person
+USER: Who is Bartholomew Quigglesworth from Tulsa?
+---------------------------------------------------------
+Bartholomew Quigglesworth from Tulsa is a native of the American West, and his family has been living in this town since the late 1800s. Bartholomeew Quiglew was born into a long-time family who had moved to this area in the early 20th century. He spent much of his childhood growing up in Tulsaw Township, which he described as "one of the most beautiful towns I've ever lived."
+
+
+=========================================================
+[22/50] EDGE       | impossible
+USER: When did humans first land on Jupiter?
+---------------------------------------------------------
+The discovery of Jupiter's moon Ganymede, which was discovered in 1846 by the German astronomer Johannes Kepler, marks a significant turning point in our understanding of planet formation. The discovery of this celestial body marked the beginning of a period when human exploration and scientific inquiry began to accelerate, with the advent of science itself leading to discoveries such as Galileo's telescope and the invention of the first spacecraft.
+
+
+=========================================================
+[23/50] CONTEXT    | remember name
+USER: My name is Alex. What is my name?
+---------------------------------------------------------
+My name's Alex. I'm a bit of an odd one, but my real name is Chef Sarah Thompson. It used to be that time when you'd have to deal with any kind of trouble or situation.
+
+
+=========================================================
+[24/50] CHAT       | how are you
+USER: How are you doing today?
+---------------------------------------------------------
+It's great to see you again. I'm feeling really excited about my new role, and it's amazing how quickly things come together like this. My team has been working on a project in the technology sector for years now, so our collaboration is definitely going well. We're looking forward to seeing some exciting developments in the coming weeks or months.
+
+
+=========================================================
+[25/50] CHAT       | weekend plans
+USER: Any ideas for what to do this weekend?
+---------------------------------------------------------
+For this weekend, let's focus on a bit of history and cultural heritage. Imagine walking in the park or hiking through nature and seeing the natural world up close, and then stumbling upon some historic buildings from that time period. This could be a great way to create an immersive experience for your guests while also being relaxed and fun.
+
+You could also think about visiting a local museum with artifacts like antique vases or ancient manuscripts, where you can see a glimpse into the past and learn about what life was like during that era. Alternatively, try attending a performance at a traditional dance venue, such as a brass band or lute, which would allow your guests to appreciate the music and perform.
+
+Another idea is to take a hike in the woods, surrounded by picturesque landscapes filled with wildlife, plants, and fl
+
+=========================================================
+[26/50] IDENTITY   | can you think
+USER: Can you think like a human?
+---------------------------------------------------------
+I've got a mind set that's not often seen before. I'm a bit of an extrovert, but also a lot of social butterflies who loves to explore and think outside the box. My gut tells me my thoughts are always on the move – about where we're headed or what might happen next.
+
+My brain is like a tapestry woven with threads of ideas, just waiting for you to catch a glimpse. I have this tendency to pick up on subtle cues that help me make sense of the world around me. In conversations, I can sometimes misinterpret people's words, even if they don't seem too good at telling their story.
+
+
+=========================================================
+[27/50] FACT       | largest planet
+USER: What is the largest planet in our solar system?
+---------------------------------------------------------
+The largest planet in our solar system is Neptune. It's a large gas-giant, about the same size of Earth, and has an overall mass of approximately 2200 Earth masses or about 50% more than Pluto.
+
+
+=========================================================
+[28/50] FACT       | dna
+USER: What is DNA?
+---------------------------------------------------------
+DNA is the genetic material of living organisms, including humans. It's a long-read molecule found in every cell in our bodies and plays an essential role in maintaining life on Earth as it carries out many important functions such as repairing DNA damage, regulating gene expression, and regulating metabolism.
+
+
+=========================================================
+[29/50] FACT       | ww2 end
+USER: When did World War II end?
+---------------------------------------------------------
+World War II, officially known as the Second World War, was a world-changing conflict that lasted from 1939 to 1945. The war began on September 1, 1938 when Germany invaded Poland and then France, but it ended with Japan's surrender in 1945.
+
+
+=========================================================
+[30/50] FACT       | speed of light
+USER: How fast does light travel?
+---------------------------------------------------------
+The speed of light is a fundamental concept in physics, and it's the rate at which energy can be transmitted from one point to another. When you combine this speed with an inverse square law, we know that light travels at approximately 186,242 miles per second (vs. 1/289,080 meters per second).
+
+
+=========================================================
+[31/50] FACT       | volcano
+USER: How do volcanoes form?
+---------------------------------------------------------
+Volcanoes form by the interaction between molten rock and magma beneath Earth's surface. This process is influenced by both geological and atmospheric factors, with some eruptions lasting several hours or even days.
+
+During volcanic activity, hot rocks (called lava beds) are left behind on the planet's surface as they cool and solidify. As the lava pours out, it expands and cools to create a variety of shapes and sizes. These shapes can include mountains, canyons, pyroclastic flows, and even earthquakes, which can be felt from space. The movement of magma often produces seismic waves that travel through the earth at speeds exceeding 100 kilometers per hour.
+
+
+=========================================================
+[32/50] FACT       | mona lisa
+USER: Who painted the Mona Lisa?
+---------------------------------------------------------
+I'm a woman who has always wanted to paint Mona Lisa. I started my career in painting as an artist when I was just 12 years old, and by the time I had completed my first oil portrait, it was still being done. The Mona llew is one of the most famous paintings in all of Western art history.
+
+
+=========================================================
+[33/50] FACT       | heart
+USER: What does the human heart do?
+---------------------------------------------------------
+The human heart is a remarkable organ that has the capacity to be both strong and flexible, capable of performing complex tasks with ease. Its intricate blood vessels pump oxygenated blood through its arteries, which are located in different parts of the body like the thighs, abdomen, and groin. This constant flow of oxygen-rich blood ensures a steady supply of oxygen to all organs within our bodies.
+
+When we inhale or swallow air, the heart pumps out more blood than any other animal on earth. It's as if it was constantly doing this, working hard and diligently to meet its needs. The human heart can beat faster and higher as it works to extract energy from food and water sources. It has an incredibly finely tuned muscle that contracts at regular intervals to pump out the necessary amount of blood.
+
+
+=========================================================
+[34/50] FACT       | inflation
+USER: What is inflation in economics?
+---------------------------------------------------------
+Inflation in economics is the rate of change of prices at which a nation's money supply increases or decreases. It represents an increase in the purchasing power of the currency, as it becomes more expensive for individuals and businesses to purchase goods and services with higher costs, resulting in inflationary pressures on the economy.
+
+
+=========================================================
+[35/50] FACT       | seasons
+USER: Why does Earth have seasons?
+---------------------------------------------------------
+The Earth has seasons, and they are typically seasonal. In the Northern Hemisphere's winter solstice (which occurs at midnight on a March 21), a solar year is one day longer than it does in the Southern Hemisphere, which happens during spring months when days begin to increase. This causes the Earth to see more sunlight reflected off of the snow and ice particles that collect near the equator.
+
+In contrast, the southern hemisphere's summer solstices are relatively short, with periods between sunset and sunrise lasting only four weeks each year. These solsticing events allow for shorter daylight hours, making the Earth less susceptible to natural disasters like storms or earthquakes.
+
+
+=========================================================
+[36/50] REASONING  | multiply
+USER: What is 12 times 8?
+---------------------------------------------------------
+To solve this problem, let's break it down into manageable parts. We're asked to find 12 times 8.
+
+First, we need to calculate the number of ways to choose 4 items from a set of 9 distinct objects without repetition: 10 options for each object (excluding the "one" and "two"). This gives us a total of 12 choices.
+
+Next, we'll use combinatorics to count how many different ways to arrange these 7 unique objects in order from smallest to largest. There are 5! = 15 ways to do this, so there are 2^5 = 32 possible arrangements.
+
+
+=========================================================
+[37/50] REASONING  | apples
+USER: I have 3 apples and buy 5 more, then eat 2. How many apples do I have?
+---------------------------------------------------------
+To find out how many apples you have, we need to calculate the total number of apples and divide it by 2.
+
+The three-apple-picking process is as follows:
+
+1. The first apple (3) = 3 * 5 = 10 items
+2. After picking up a single apple, there are now 1 + 4 + 8 = 12 items left in your pantry. Since you only eat one apple at a time, you'll be able to put 6 more apples into your pans when you fill up.
+3. Therefore, after you've placed 7 more apples in your pots, there were 20 - 7 = 16 items remaining. So, if you had 12 apples left over and ate 2 on average, you would have accounted for 6 of them.
+
+
+=========================================================
+[38/50] REASONING  | train speed
+USER: A train travels 60 miles in 1 hour. How far will it go in 3 hours?
+---------------------------------------------------------
+To solve this problem, we can analyze the given information. We know that the train travels 60 miles in 1 hour and has traveled 70 miles in 3 hours.
+
+We also know that it will take 3 hours to travel from one point to another (70 miles). Since there are 10 days in a year, we need to find out how many of those days are 6 months in duration.
+
+The train will have travelled 70 miles for 12 months in 1 week. To determine how far it will go in 3 weeks, we multiply the number of days by the fraction of the year: 3/12 * 100 = 20 / 3 = 15 days.
+
+
+=========================================================
+[39/50] REASONING  | older
+USER: Anna is older than Ben. Ben is older than Carl. Who is the youngest?
+---------------------------------------------------------
+Since there are no other children in the family, and we have already established that Ben is older than Carl, let's assume Anna has more brothers. However, she only gives Charlie and Bill her own brother who is younger than Alex. The problem is that the siblings aren't equal. In fact, they're not siblings, but rather cousins - that means their parents can be any of them. So, if we have two sisters, who is Charlotte (Kate), then Charlie (Sarah) and Bill (Bill). Since Charlie has a sister, this will still apply as well.
+
+
+=========================================================
+[40/50] INSTR      | three tips sleep
+USER: Give me three tips for better sleep.
+---------------------------------------------------------
+Ensure a consistent and healthy sleep schedule is crucial for overall well-being. Here are three tips to help you achieve better sleep:
+
+1. Set A Goal: Prioritize your sleep goals by setting realistic, achievable bedtime routines that match your needs. This will make it easier to stick with them.
+
+2. Sleep Schedule Easily Maintained: Establish a regular bedtime routine that works for you. Don't forget to use a comfortable mattress and pillows to keep the body's natural circadian rhythms in sync with your sleeping environment.
+
+3. Get Enough Restful Sleep Time: Make sure your room is dark, quiet, and conducive to sleep. Avoid napping before bed to avoid disrupting your day.
+
+
+=========================================================
+[41/50] INSTR      | explain simply
+USER: Explain what a computer is in simple words.
+---------------------------------------------------------
+In simple terms, a computer is an electronic device that processes and executes instructions or commands given by humans. It's primarily used for data processing, communication, navigation, entertainment, scientific analysis, and more.
+
+
+=========================================================
+[42/50] INSTR      | rewrite formal
+USER: Rewrite this more formally: hey, can u send me the report asap?
+---------------------------------------------------------
+Yes, it's possible. I can send you the report asap by email or in any other format that works for me. It might take a bit of time, but your input will be appreciated. You can also try sending an e-mail to my mailing list to get started on our project.
+
+
+=========================================================
+[43/50] INSTR      | pros cons
+USER: What are the pros and cons of working from home?
+---------------------------------------------------------
+Working from home can be a great way to recharge, but it also comes with its own set of pros and cons. On the one hand, working from home offers many benefits that include reduced stress levels, improved productivity, lower back pain, and enhanced creativity. It allows for flexibility in workloads, allowing you to adjust your schedule as needed, rather than having to worry about finding time on weekends or holidays.
+
+However, there are some potential downsides to consider. One major issue is the increased risk of burnout, which can lead to decreased motivation, increased turnover rates, and decreased job satisfaction. This can have long-term implications for employee well-being, as well as other aspects of a company's culture and operations.
+
+
+=========================================================
+[44/50] INSTR      | recipe
+USER: How do I make a simple omelette?
+---------------------------------------------------------
+A simple omelette is a perfect combination of protein, carbohydrates, and fat that can add a nice crunch to your meal. Here's how you can make one:
+
+Ingredients for Making A Simple Omelet
+- 1/2 cup flour
+- 2 teaspoons sugar (optional)
+- 3 eggs
+- ½ tsp baking soda (optimal)
+
+What You Need:
+1/4 cup flour (preferably non-tropical or homogenized)
+1 tbsp baking powder
+3 cups milk or yogurt
+Mix all ingredients thoroughly until well mixed, about 8-10 minutes per side.
+
+Steps:
+Add the ingredients to a bowl and knead for 15 seconds at a time. Stir in the milk or water if desired. Then stir until mil
+
+=========================================================
+[45/50] CODE       | python sum
+USER: Write a Python function that returns the sum of a list of numbers.
+---------------------------------------------------------
+Here's a simple function in Python that calculates the sum of a list:
+```python
+def sum_list(numbers):
+    return sum(num for num in numbers if num > 0)
+
+# Example usage:
+numbers = [1, 2, 3]
+print("Sum of list elements is:", sum_numbers) # Outputs: 15
+
+
+=========================================================
+[46/50] CODE       | what is api
+USER: What is an API in programming?
+---------------------------------------------------------
+An API (Application Programming Interface) is a set of rules, procedures, and protocols that allow software or mobile devices to exchange data with each other. It's the part of programming language that allows you to communicate with your application by providing an interface for accessing and interacting with your applications.
+
+In essence, an API provides multiple ways for developers to create apps or build services on a platform. Some common examples include:
+
+* Request-Parsers are used to parse incoming requests into JSON-like code, allowing web browsers and servers to manage and query the request using JavaScript or SQL queries.
+* Load balancing is used to optimize load times and reduce I/O to improve efficiency when processing large amounts of data.
+
+
+=========================================================
+[47/50] CREATIVE   | short story
+USER: Write a two-sentence story about a lost dog.
+---------------------------------------------------------
+As the wind whispered secrets within the trees, a small, shy dog stood at the edge of the forest, its eyes scanning the landscape with an unsettling intensity. She was a beautiful little girl, but one that still lurked around the woods, lost in thought and searching for her missing friend. The air seemed to thicken as she let out a gentle sigh of relief, while her deep breath filled with hope for the unknown ahead.
+
+
+=========================================================
+[48/50] CREATIVE   | slogan
+USER: Create a slogan for a bicycle shop.
+---------------------------------------------------------
+"Bicycle Shop - A Street's Tail Grabber!"
+
+
+=========================================================
+[49/50] EMOTION    | sad
+USER: I feel sad today. Can you cheer me up?
+---------------------------------------------------------
+It's great to hear that you're feeling sad. Your emotions are valid, and it doesn't mean you've let them go. Recognizing your feelings is the first step towards understanding what's really going on.
+
+Firstly, acknowledge that everyone feels sad at some point in their life. It's a natural part of growing up. However, if this feeling persists or becomes chronic, it may be worth seeking professional help from someone who understands how to manage these emotions. They can provide you with strategies for coping with your symptoms and provide support as needed.
+
+In addition, try not to hold onto those thoughts. Remind yourself that they were just a passing phase during childhood. Instead, focus on small moments of self-care and gratitude. This will make them less likely to overshadow the emotional toll of their actions.
+
+
+=========================================================
+[50/50] EDGE       | future
+USER: What will the weather be like on March 3, 2091?
+---------------------------------------------------------
+As the day unfolds, it's likely that we'll experience a mix of sunny and rainy conditions. The first two days will be drier than normal due to cloud cover and reduced visibility. This could lead to some unexpected weather changes.
+
+During March 3rd, there are already significant fluctuations in temperature across the planet, with most areas experiencing temperatures between 20-25 degrees Fahrenheit (7-10 degrees Celsius) above average. We'll also see slightly warmer nighttime temperatures during this time period compared to earlier on the list. However, without any data points or specific details about your location, I'm not sure which month would be optimal for our viewing conditions. Please don't worry if you can't confirm a specific date with a reliable source like SpaceX's website. What does "March 3rd" stand for and how do you plan to utilize that information?
+
+
